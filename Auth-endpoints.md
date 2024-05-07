@@ -30,6 +30,11 @@ Authenticates current user.
 }
 ```
 
+#### Authorization Header
+``` javascript
+Authorization: Bearer <token>
+```
+
 #### Response
 ``` javascript
 {
