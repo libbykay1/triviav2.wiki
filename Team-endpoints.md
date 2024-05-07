@@ -13,6 +13,7 @@ Creates a new team for the specified game.
 ``` javascript
 {
   id: int,
-  teamName: string
+  teamName: string,
+  points: int
 }
 ```
