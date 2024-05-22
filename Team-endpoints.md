@@ -1,5 +1,5 @@
 ### `POST api/v1/team/{gameId}/new`
-Creates a new team for the specified game. 
+Creates a new team for the current game. 
 
 #### Request
 ``` javascript
@@ -8,6 +8,19 @@ Creates a new team for the specified game.
 
 }
 ```
+
+#### Response
+``` javascript
+{
+  id: int,
+  teamName: string,
+  points: int
+}
+```
+
+### `PATCH api/v1/team/{teamId}/{gameId}/join`
+Assigns a team to the current game. 
+
 
 #### Response
 ``` javascript
