@@ -43,3 +43,6 @@ Authorization: Bearer <token>
 }
 ```
 
+### `POST api/v1/auth/logout`
+Logs out the current user. 
+
