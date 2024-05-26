@@ -50,3 +50,16 @@ Assigns a team to the current game.
   points: int
 }
 ```
+
+### `GET api/v1/team/{userId}/team`
+Retrieves the team of the given user. 
+
+
+#### Response
+``` javascript
+{
+  id: int,
+  teamName: string,
+  points: int
+}
+```
