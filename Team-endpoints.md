@@ -14,7 +14,8 @@ Creates a new team for the current game.
 {
   id: int,
   teamName: string,
-  points: int
+  points: int,
+  owner: null
 }
 ```
 
@@ -24,7 +25,10 @@ Changes the name of an existing team.
 #### Request
 ``` javascript
 {
-  teamName: string
+  id: int,
+  teamName: string,
+  points: int,
+  owner: null
 
 }
 ```
@@ -34,7 +38,11 @@ Changes the name of an existing team.
 {
   id: int,
   teamName: string,
-  points: int
+  points: int,
+  owner: {
+   id: int,
+   email: string,
+   teamId: int
 }
 ```
 
@@ -47,7 +55,12 @@ Assigns a team to the current game.
 {
   id: int,
   teamName: string,
-  points: int
+  points: int,
+,
+  owner: {
+   id: int,
+   email: string,
+   teamId: int
 }
 ```
 
@@ -60,6 +73,11 @@ Retrieves the team of the given user.
 {
   id: int,
   teamName: string,
-  points: int
+  points: int,
+,
+  owner: {
+   id: int,
+   email: string,
+   teamId: int
 }
 ```
