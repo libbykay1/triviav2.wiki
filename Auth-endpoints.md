@@ -1,11 +1,12 @@
 ### `POST api/v1/auth/register`
-Registers a new user with PLAYER permissions. 
+Registers a new user with PLAYER permissions and creates a new team if a team name is provided.
 
 #### Request
 ``` javascript
 {
   email: string,
-  password: string
+  password: string,
+  teamRequestDto: { teamName: string }
 
 }
 ```
