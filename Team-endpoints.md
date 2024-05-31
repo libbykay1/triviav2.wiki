@@ -86,3 +86,23 @@ Retrieves the team of the given user.
   }
 }
 ```
+
+### `GET api/v1/team/{gameId}/teams`
+Retrieves the teams for a given game. 
+
+
+#### Response
+``` javascript
+[
+{
+  id: int,
+  teamName: string,
+  points: int,
+  owner: {
+   id: int,
+   email: string,
+   teamId: int
+  }
+}
+]
+```
