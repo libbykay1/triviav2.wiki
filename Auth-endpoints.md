@@ -14,8 +14,8 @@ Registers a new user with PLAYER permissions and creates a new team if a team na
 #### Response
 ``` javascript
 {
-  token: string
-
+  token: string,
+  userId: integer
 }
 ```
 
@@ -35,8 +35,8 @@ Authenticates current user.
 #### Response
 ``` javascript
 {
-  token: string
-
+  token: string,
+  userId: integer
 }
 ```
 
