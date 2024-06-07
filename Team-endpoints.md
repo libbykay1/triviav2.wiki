@@ -1,3 +1,21 @@
+### `GET api/v1/team/{teamId}`
+Retrieves the team with the provided id. 
+
+
+#### Response
+``` javascript
+{
+  id: int,
+  teamName: string,
+  points: int,
+  owner: {
+   id: int,
+   email: string,
+   teamId: int
+  }
+}
+```
+
 ### `POST api/v1/team/{gameId}/new`
 Creates a new team for the current game. 
 
