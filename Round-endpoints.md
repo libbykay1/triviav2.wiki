@@ -13,6 +13,7 @@ Retrieves a round by its game id and round number.
   visible: boolean,
   published: boolean,
   category: string,
+  type: string,
   tags: string[],
   questions: [
    {
